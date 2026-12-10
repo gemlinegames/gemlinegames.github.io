@@ -1,0 +1,21 @@
+HOW TO PUT THIS WEBSITE ON GITHUB PAGES (free)
+
+1. Make a free account at github.com (choose a username, e.g. gemlinegames).
+2. Click "+" (top right) > New repository.
+   Repository name: <your-username>.github.io     (exactly this, e.g. gemlinegames.github.io)
+   Choose Public. Click Create repository.
+3. On the new repository page click "uploading an existing file".
+4. Open this site folder on your computer, select EVERYTHING inside it
+   (index.html, style.css, app-ads.txt, .nojekyll, and the folders privacy, games, assets)
+   and drag them into the GitHub page. (If .nojekyll is hidden, it is optional.)
+5. Click "Commit changes".
+6. Repository > Settings > Pages. Under "Build and deployment" choose
+   Source: "Deploy from a branch", Branch: main, folder: / (root). Save.
+7. Wait 1-3 minutes. Your site is at https://<your-username>.github.io/
+   Privacy policy link for Play Console:  https://<your-username>.github.io/privacy/
+
+BEFORE PUBLISHING: open index.html, privacy/index.html and replace YOUR_EMAIL@example.com
+with your studio email (search for it in Notepad).
+
+NEW GAME LATER: copy the folder games/blockpuzzle to games/<newgame>, edit its text, and copy
+the "card" block in index.html. The privacy link stays the same for every game.
